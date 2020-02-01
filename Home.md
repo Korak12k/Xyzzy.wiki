@@ -1,0 +1,1 @@
+Welcome to the Xyzzy wiki!  Gerry started this January 31, 2020 after discovering it via following a "map" (believe it or not).  Among other things, it will help me learn Github and create sets of notes for that and other projects.
